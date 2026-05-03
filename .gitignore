@@ -53,7 +53,7 @@ Thumbs.db
 *.swo
 *.suo
 
-# Package manager locks (keep only one — uncomment the one you don't use)
-# package-lock.json
-# yarn.lock
-# pnpm-lock.yaml
+Package manager locks (keep only one — uncomment the one you don't use)
+ package-lock.json
+yarn.lock
+ pnpm-lock.yaml
